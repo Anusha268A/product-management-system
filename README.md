@@ -1,1 +1,2 @@
-Product management system developed using HTML,CSS,JavaScript
+#Product management system 
+A responsive web page developed using HTML,CSS,JavaScript
